@@ -1,0 +1,19 @@
+version: '3'
+
+services:
+
+  mysql:
+    image: mysql
+    container_name: Examen_MySQL
+    environment:
+      MYSQL_DATABASE: construccion
+      MYSQL_ROOT_PASSWORD: 1234
+    ports:
+      - "3307:3306"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: Examen_RabbitMQ
+    ports:
+       - "5673:5672"
+       - "15673:15672"
